@@ -1,0 +1,44 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+#navv {
+    width: 80%;
+    height: 100px;
+    position: sticky;  /* ✅ correct */
+    top: 10px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h1{
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.nav-btn{
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    font-size: 20px;
+
+}
+.aftr-login{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 30px;
+position:relative;
+}
+
+.logout-verify{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 90px;
+    left: 0;
+}
